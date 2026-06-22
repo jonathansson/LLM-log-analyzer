@@ -9,5 +9,5 @@ How to run:
 
 2. Run analyzer.py.
 
-Dependencies
+Dependencies:
 Ollama Python library
